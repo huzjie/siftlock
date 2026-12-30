@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siftlock"
+version = "1.0.0"
+description = "Retrieval and evidence-locking layer for long documents: semantic chunking, BM25 hybrid scoring, budgeted assembly, four-valued guards, hash-chain ledger"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "siftlock contributors" }]
+keywords = [
+  "rag",
+  "retrieval",
+  "bm25",
+  "chunking",
+  "citation",
+  "evidence",
+  "prompt-injection",
+  "guard",
+  "hash-chain",
+  "zero-dependency",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Text Processing :: Linguistic",
+  "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+siftlock = "siftlock.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/huzjie/siftlock"
+Issues = "https://github.com/huzjie/siftlock/issues"
+
+[tool.setuptools.packages.find]
+include = ["siftlock*"]

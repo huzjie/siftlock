@@ -1,0 +1,10 @@
+{
+  "name": "authority-first",
+  "description": "权威优先：官方 > 内部 > 社区 > 外部",
+  "weights": {"rel": 0.26, "auth": 0.30, "fresh": 0.08, "cov": 0.16,
+              "len": 0.08, "risk": 0.08, "consent": 0.04},
+  "mmr_lambda": 0.7,
+  "block_on_poison": true,
+  "default_top_k": 6,
+  "default_max_tokens": 1200
+}

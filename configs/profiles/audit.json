@@ -1,0 +1,10 @@
+{
+  "name": "audit",
+  "description": "审计模式：覆盖与风险双高，所有证据必须带引文位置",
+  "weights": {"rel": 0.26, "auth": 0.20, "fresh": 0.06, "cov": 0.24,
+              "len": 0.06, "risk": 0.14, "consent": 0.04},
+  "mmr_lambda": 0.8,
+  "block_on_poison": true,
+  "default_top_k": 8,
+  "default_max_tokens": 2000
+}

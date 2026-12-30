@@ -1,0 +1,10 @@
+{
+  "name": "coverage-first",
+  "description": "覆盖优先：多维度问题必须答全，覆盖权重 0.34",
+  "weights": {"rel": 0.24, "auth": 0.12, "fresh": 0.08, "cov": 0.34,
+              "len": 0.08, "risk": 0.09, "consent": 0.05},
+  "mmr_lambda": 0.65,
+  "block_on_poison": true,
+  "default_top_k": 8,
+  "default_max_tokens": 1600
+}

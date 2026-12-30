@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "siftlock evidence",
+  "type": "object",
+  "properties": {
+    "evidence_id": {"type": "string"},
+    "doc_id": {"type": "string"},
+    "chunk_id": {"type": "string"},
+    "heading": {"type": "string"},
+    "text": {"type": "string", "minLength": 1},
+    "start": {"type": "integer", "minimum": 0},
+    "end": {"type": "integer", "minimum": 0},
+    "tokens": {"type": "integer", "minimum": 0},
+    "verdict": {"type": "string",
+      "enum": ["allow", "ask", "deny", "error"]},
+    "tier": {"type": "string", "enum": ["full", "summary", "drop"]},
+    "hash": {"type": "string"}
+  },
+  "required": ["chunk_id", "doc_id", "text", "start", "end", "tokens"]
+}

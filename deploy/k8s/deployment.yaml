@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: siftlock
+  labels:
+    app: siftlock
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: siftlock
+  template:
+    metadata:
+      labels:
+        app: siftlock
+    spec:
+      containers:
+        - name: siftlock
+          image: siftlock:1.0.0
+          ports:
+            - containerPort: 8080
+          env:
+            - name: SIFTLOCK_PROFILE
+              value: standard
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 15
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: siftlock
+spec:
+  selector:
+    app: siftlock
+  ports:
+    - port: 80
+      targetPort: 8080
+  type: ClusterIP

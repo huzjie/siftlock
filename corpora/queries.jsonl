@@ -1,0 +1,10 @@
+{"id": "Q01", "query": "缓存穿透怎么解决", "expect_head": "缓存穿透", "note": "标准命中"}
+{"id": "Q02", "query": "令牌桶限流", "expect_head": "令牌桶限流", "note": "英文+中文混合"}
+{"id": "Q03", "query": "熔断器打开后怎么办", "expect_head": "熔断降级", "note": "语义相近不同标题"}
+{"id": "Q04", "query": "\"缓存击穿\"", "expect_head": "缓存击穿", "note": "引号短语权重 2.0"}
+{"id": "Q05", "query": "热点 key 过期瞬间大量请求", "expect_head": "缓存击穿", "note": "长句命中"}
+{"id": "Q06", "query": "过期时间加随机抖动", "expect_head": "缓存雪崩", "note": "细节命中"}
+{"id": "Q07", "query": "空值写入缓存", "expect_head": "缓存穿透", "note": "方案描述命中"}
+{"id": "Q08", "query": "桶容量和速率可配置", "expect_head": "令牌桶限流", "note": "参数命中"}
+{"id": "Q09", "query": "半开状态探活", "expect_head": "熔断降级", "note": "状态词命中"}
+{"id": "Q10", "query": "布隆过滤器前置拦截", "expect_head": "缓存穿透", "note": "技术词命中"}

@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "siftlock profile",
+  "type": "object",
+  "properties": {
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "weights": {"type": "object",
+      "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}},
+    "mmr_lambda": {"type": "number", "minimum": 0, "maximum": 1},
+    "block_on_poison": {"type": "boolean"},
+    "default_top_k": {"type": "integer", "minimum": 1},
+    "default_max_tokens": {"type": "integer", "minimum": 1}
+  },
+  "required": ["name", "weights"],
+  "additionalProperties": false
+}

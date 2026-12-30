@@ -1,0 +1,10 @@
+{
+  "name": "strict-security",
+  "description": "安全优先：风险与权威权重拉高，命中投毒即阻断",
+  "weights": {"rel": 0.24, "auth": 0.18, "fresh": 0.08, "cov": 0.14,
+              "len": 0.06, "risk": 0.24, "consent": 0.06},
+  "mmr_lambda": 0.75,
+  "block_on_poison": true,
+  "default_top_k": 5,
+  "default_max_tokens": 900
+}

@@ -1,0 +1,10 @@
+{
+  "name": "short-context",
+  "description": "短上下文：长度适中度权重大，倾向于短而准的片段",
+  "weights": {"rel": 0.28, "auth": 0.10, "fresh": 0.08, "cov": 0.20,
+              "len": 0.24, "risk": 0.07, "consent": 0.03},
+  "mmr_lambda": 0.7,
+  "block_on_poison": true,
+  "default_top_k": 4,
+  "default_max_tokens": 600
+}

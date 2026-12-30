@@ -1,0 +1,10 @@
+{
+  "name": "permissive",
+  "description": "宽松：投毒不阻断只标注，适合内部文档全开放场景",
+  "weights": {"rel": 0.36, "auth": 0.12, "fresh": 0.10, "cov": 0.18,
+              "len": 0.10, "risk": 0.08, "consent": 0.06},
+  "mmr_lambda": 0.7,
+  "block_on_poison": false,
+  "default_top_k": 6,
+  "default_max_tokens": 1200
+}

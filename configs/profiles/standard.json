@@ -1,0 +1,10 @@
+{
+  "name": "standard",
+  "description": "默认权重：相关度为主，覆盖与权威辅助",
+  "weights": {"rel": 0.32, "auth": 0.14, "fresh": 0.10, "cov": 0.20,
+              "len": 0.10, "risk": 0.09, "consent": 0.05},
+  "mmr_lambda": 0.7,
+  "block_on_poison": true,
+  "default_top_k": 6,
+  "default_max_tokens": 1200
+}

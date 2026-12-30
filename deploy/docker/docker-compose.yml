@@ -1,0 +1,18 @@
+services:
+  siftlock:
+    build:
+      context: ../..
+      dockerfile: deploy/docker/Dockerfile
+    image: siftlock:1.0.0
+    ports:
+      - "8080:8080"
+    environment:
+      SIFTLOCK_PROFILE: standard
+      SIFTLOCK_MAX_BODY: "1048576"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=2)"]
+      interval: 30s
+      timeout: 3s
+      retries: 3

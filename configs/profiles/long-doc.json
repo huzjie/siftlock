@@ -1,0 +1,10 @@
+{
+  "name": "long-doc",
+  "description": "长文档：预算拉大、top_k 拉高，面向大上下文模型",
+  "weights": {"rel": 0.30, "auth": 0.14, "fresh": 0.10, "cov": 0.22,
+              "len": 0.08, "risk": 0.10, "consent": 0.06},
+  "mmr_lambda": 0.6,
+  "block_on_poison": true,
+  "default_top_k": 12,
+  "default_max_tokens": 4000
+}

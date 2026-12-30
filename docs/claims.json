@@ -1,0 +1,12 @@
+{
+  "adrs": 20,
+  "corpora": 3,
+  "doctor_groups": 6,
+  "doctor_items": 40,
+  "examples": 18,
+  "profiles": 9,
+  "py_modules": 72,
+  "rules": 19,
+  "schemas": 6,
+  "tests": 257
+}

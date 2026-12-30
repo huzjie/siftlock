@@ -1,0 +1,14 @@
+[Unit]
+Description=siftlock retrieval and evidence-locking service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/siftlock
+ExecStart=/usr/bin/python3 -m siftlock serve --host 0.0.0.0 --port 8080 --index /opt/siftlock/data/index.json
+Restart=on-failure
+RestartSec=3
+Environment=SIFTLOCK_PROFILE=standard
+
+[Install]
+WantedBy=multi-user.target
